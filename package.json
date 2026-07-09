@@ -1,5 +1,5 @@
 {
-  "name": "opencode-poke-plugin",
+  "name": "@vibecodingagency/opencode-poke-plugin",
   "version": "1.0.0",
   "description": "OpenCode plugin that injects POKE stimuli into LLM context on mouse clicks with visual ripple feedback",
   "type": "module",
@@ -35,7 +35,7 @@
     "mouse",
     "ripple"
   ],
-  "author": "",
+  "author": "Vibe Coding Agency <engineering@vibecodingagency.com>",
   "license": "MIT",
   "engines": {
     "opencode": ">=1.0.0"
@@ -55,5 +55,16 @@
   },
   "devDependencies": {
     "typescript": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vibe-Coding-Agency/opencode-poke-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vibe-Coding-Agency/opencode-poke-plugin/issues"
+  },
+  "homepage": "https://github.com/Vibe-Coding-Agency/opencode-poke-plugin#readme",
+  "publishConfig": {
+    "access": "restricted"
   }
 }
