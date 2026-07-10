@@ -54,7 +54,8 @@
     }
   },
   "devDependencies": {
-    "typescript": "^5.4.0"
+    "typescript": "^5.4.0",
+    "@opencode-ai/plugin": ">=1.0.0"
   },
   "repository": {
     "type": "git",
