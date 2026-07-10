@@ -1,6 +1,6 @@
 {
   "name": "@vibecodingagency/opencode-poke-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenCode plugin that injects POKE stimuli into LLM context on mouse clicks with visual ripple feedback",
   "type": "module",
   "main": "./dist/server.js",
