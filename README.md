@@ -1,5 +1,7 @@
 # opencode-poke-plugin
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 An OpenCode plugin that injects POKE stimuli into the LLM context window.
 
 ## What it does
